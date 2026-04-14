@@ -50,8 +50,8 @@ def search_note(notes):
 
 def delete_note(notes):
     try:
-        removel_index=int(input("Enter the removed index number  : "))
-        removed_note = notes.pop(removel_index - 1)
+        removal_index=int(input("Enter the removed index number  : "))
+        removed_note = notes.pop(removal_index - 1)
         print("Successfully removed:", removed_note.get('title'))
     except Exception:
         print("Error: ❌ Invalid note number.\n Enter the INDEX NUMBER")
